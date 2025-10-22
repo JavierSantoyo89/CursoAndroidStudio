@@ -11,5 +11,5 @@ val pedro = person("Pedro","Perez",civilStatus.single)
         println("No son iguales")
 
     }
-
+println(andrea)
 }
